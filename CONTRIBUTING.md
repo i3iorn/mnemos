@@ -47,4 +47,4 @@ Reporting issues
 - Use the bug/feature templates when opening issues so we can triage them quickly.
 
 License
-- By contributing you agree that your contributions are licensed under the project MIT license.
+- By contributing you agree that your contributions are licensed under the project's MIT + No Capture License (MITNC-1.1), as set out in the `LICENSE` file.

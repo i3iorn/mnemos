@@ -1,6 +1,8 @@
 mnemoreg
 ========
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 A tiny, dependency-free, thread-safe registry mapping useful for registering
 callables and values by string keys. Designed to be embedded in other projects
 or used as a small standalone utility.
@@ -196,7 +198,7 @@ Suggested flow for external contributors:
 
 License
 -------
-MIT — see the `LICENSE` file.
+MIT + No Capture License (MITNC-1.1) — see the `LICENSE` file.
 
 Maintainers
 -----------
